@@ -1,0 +1,15 @@
+# Runtime game state (contains player names & gifts from past sessions)
+data/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs & environment files
+*.log
+.env
+.env.*
+
+# Dependencies (none required, but ignored just in case)
+node_modules/
